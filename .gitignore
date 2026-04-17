@@ -1,0 +1,189 @@
+```gitignore
+# ==================================================
+# FASTAPI / PYTHON COMPLETE .gitignore
+# ==================================================
+
+# ------------------------------
+# Python bytecode / cache
+# ------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ------------------------------
+# Virtual environments
+# ------------------------------
+venv/
+env/
+ENV/
+.venv/
+.virtualenv/
+
+# ------------------------------
+# Environment variables / secrets
+# ------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+secrets.json
+
+# ------------------------------
+# IDE / Editor
+# ------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.bak
+*.tmp
+
+# ------------------------------
+# OS generated files
+# ------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ------------------------------
+# Logs
+# ------------------------------
+*.log
+logs/
+uvicorn.log
+gunicorn.log
+
+# ------------------------------
+# Testing / coverage
+# ------------------------------
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.cache/
+
+# ------------------------------
+# Type checker / lint cache
+# ------------------------------
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+
+# ------------------------------
+# Build / packaging
+# ------------------------------
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+pip-wheel-metadata/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ------------------------------
+# Jupyter Notebook
+# ------------------------------
+.ipynb_checkpoints/
+
+# ------------------------------
+# Local database files
+# ------------------------------
+*.db
+*.sqlite3
+*.sqlite
+db.sqlite3
+
+# ------------------------------
+# Uploads / media / generated files
+# ------------------------------
+uploads/
+media/
+static/uploads/
+tmp/
+temp/
+
+# ------------------------------
+# FastAPI specific
+# ------------------------------
+instance/
+.openapi.json
+
+# ------------------------------
+# Alembic cache only
+# Keep migration versions folder tracked
+# ------------------------------
+alembic/__pycache__/
+
+# ------------------------------
+# Docker overrides / local only
+# ------------------------------
+docker-compose.override.yml
+
+# ------------------------------
+# Node (if frontend inside same repo)
+# ------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ------------------------------
+# VS Code test artifacts
+# ------------------------------
+.history/
+
+# ------------------------------
+# Mac/Linux hidden files
+# ------------------------------
+.AppleDouble
+.LSOverride
+
+# ------------------------------
+# Backup files
+# ------------------------------
+*.orig
+*.rej
+
+# ------------------------------
+# Terraform / cloud (if used)
+# ------------------------------
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+
+# ------------------------------
+# Serverless (if used)
+# ------------------------------
+.serverless/
+
+# ------------------------------
+# Keep these files in repo manually:
+# main.py
+# requirements.txt
+# README.md
+# app/
+# alembic/versions/
+# Dockerfile
+# .env.example
+# ------------------------------
+```
